@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_painted_skin_2011",
+  "title": "Painted Skin",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q4392578",
+    "imdb": "tt2475134",
+    "tmdb": 42143
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 36,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

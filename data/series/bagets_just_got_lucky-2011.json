@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_bagets_just_got_lucky_2011",
+  "title": "Bagets: Just Got Lucky",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q4841553",
+    "imdb": "tt1933700",
+    "tmdb": 40259
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 40,
+  "genres": [
+    "Comedy",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

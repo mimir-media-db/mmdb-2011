@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_trudne_sprawy_2011",
+  "title": "Trudne sprawy",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q80336763",
+    "imdb": "tt5732752"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 18,
+  "total_episodes": 911,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PL"
+  ]
+}

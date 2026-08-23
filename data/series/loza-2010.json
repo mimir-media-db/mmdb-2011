@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_loza_2010",
+  "title": "Loza",
+  "start_year": 2010,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q6428402",
+    "imdb": "tt2054262",
+    "tmdb": 279880
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "HR"
+  ]
+}

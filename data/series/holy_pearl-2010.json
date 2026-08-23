@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_holy_pearl_2010",
+  "title": "The Holy Pearl",
+  "start_year": 2010,
+  "end_year": 2010,
+  "external_ids": {
+    "wikidata": "Q3987587",
+    "imdb": "tt2473948",
+    "tmdb": 45033
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 32,
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

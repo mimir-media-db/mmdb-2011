@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_buenagente_2011",
+  "title": "BuenAgente",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q5734950",
+    "imdb": "tt1916868",
+    "tmdb": 62613
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 19,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ES"
+  ]
+}

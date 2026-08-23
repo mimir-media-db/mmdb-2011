@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_peter_punk_2011",
+  "title": "Peter Punk",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q3283521",
+    "imdb": "tt2080042",
+    "tmdb": 87386
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 26,
+  "genres": [
+    "Comedy",
+    "Family",
+    "Music"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AR"
+  ]
+}

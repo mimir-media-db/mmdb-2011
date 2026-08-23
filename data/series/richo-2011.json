@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_richo_2011",
+  "title": "Richo",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q25339003"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "countries": [
+    "AU"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_pokerfjs_2010",
+  "title": "Pokerfjæs",
+  "start_year": 2010,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q110866463",
+    "imdb": "tt1821992",
+    "tmdb": 250823
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Comedy",
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DK"
+  ]
+}

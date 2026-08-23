@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_brain_2011",
+  "title": "Brain",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q492422",
+    "imdb": "tt3246474",
+    "tmdb": 42058
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 20,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

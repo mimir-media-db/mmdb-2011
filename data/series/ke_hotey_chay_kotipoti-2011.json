@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_ke_hotey_chay_kotipoti_2011",
+  "title": "Ke Hotey Chay Kotipoti",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q16995594",
+    "imdb": "tt4231870"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "genres": [
+    "Game-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "BD"
+  ]
+}

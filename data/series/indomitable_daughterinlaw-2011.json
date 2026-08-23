@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_indomitable_daughterinlaw_2011",
+  "title": "Indomitable Daughter-in-law",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q7263928",
+    "imdb": "tt5699442",
+    "tmdb": 129045
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 113,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

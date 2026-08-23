@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_machete_2011",
+  "title": "Machete",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q6723502",
+    "imdb": "tt1820119",
+    "tmdb": 35362
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 40,
+  "genres": [
+    "Drama",
+    "Fantasy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

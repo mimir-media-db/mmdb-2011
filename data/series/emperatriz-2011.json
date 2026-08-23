@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_emperatriz_2011",
+  "title": "Emperatriz",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q464747",
+    "imdb": "tt1925784",
+    "tmdb": 38983
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 155,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "MX"
+  ]
+}

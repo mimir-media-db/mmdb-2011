@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_american_trucker_2011",
+  "title": "American Trucker",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q4745282"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 28,
+  "countries": [
+    "US"
+  ]
+}

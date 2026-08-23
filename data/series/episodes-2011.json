@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_episodes_2011",
+  "title": "Episodes",
+  "start_year": 2011,
+  "end_year": 2017,
+  "external_ids": {
+    "wikidata": "Q1164742",
+    "imdb": "tt1582350",
+    "tmdb": 31841
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 41,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB",
+    "US"
+  ]
+}

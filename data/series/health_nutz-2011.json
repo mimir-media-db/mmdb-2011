@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_health_nutz_2011",
+  "title": "Health Nutz",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q46992824",
+    "imdb": "tt1846094",
+    "tmdb": 40176
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 12,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA"
+  ]
+}

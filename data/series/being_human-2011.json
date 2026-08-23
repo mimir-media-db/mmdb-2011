@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "s_being_human_2011",
+  "title": "Being Human",
+  "start_year": 2011,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q814788",
+    "imdb": "tt1595680",
+    "tmdb": 32022
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 52,
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA",
+    "US"
+  ]
+}

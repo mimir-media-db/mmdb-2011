@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_das_gluck_dieser_erde_2011",
+  "title": "Das Glück dieser Erde",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q1168503",
+    "imdb": "tt1772474",
+    "tmdb": 64528
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 13,
+  "genres": [
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AT"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_may_tamang_balita_2011",
+  "title": "May Tamang Balita",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q6796592",
+    "tmdb": 38981
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 100,
+  "countries": [
+    "PH"
+  ]
+}

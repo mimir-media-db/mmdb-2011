@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_manasu_mamatha_2010",
+  "title": "Manasu Mamatha",
+  "start_year": 2010,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q18127767",
+    "imdb": "tt8996230"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IN"
+  ]
+}

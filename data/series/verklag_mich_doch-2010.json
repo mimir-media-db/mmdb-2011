@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_verklag_mich_doch_2010",
+  "title": "Verklag mich doch!",
+  "start_year": 2010,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q2516543",
+    "imdb": "tt2121663",
+    "tmdb": 134300
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

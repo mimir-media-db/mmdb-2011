@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_poseidon_2011",
+  "title": "Poseidon",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q492407",
+    "imdb": "tt3543344",
+    "tmdb": 40536
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 16,
+  "genres": [
+    "Action",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

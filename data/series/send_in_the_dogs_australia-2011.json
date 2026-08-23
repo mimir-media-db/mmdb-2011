@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_send_in_the_dogs_australia_2011",
+  "title": "Send in the Dogs Australia",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q7450156",
+    "imdb": "tt2567566",
+    "tmdb": 41699
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 5,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

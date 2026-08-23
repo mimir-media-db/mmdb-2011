@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_my_place_2011",
+  "title": "My Place",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q18844752",
+    "imdb": "tt1468557",
+    "tmdb": 18370
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 26,
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

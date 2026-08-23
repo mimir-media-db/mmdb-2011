@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_tanah_kubur_2011",
+  "title": "Tanah Kubur",
+  "start_year": 2011,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20456237"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 15,
+  "total_episodes": 197,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "MY"
+  ]
+}

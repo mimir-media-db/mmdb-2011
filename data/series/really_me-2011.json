@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_really_me_2011",
+  "title": "Really Me",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q3859173",
+    "imdb": "tt1862968",
+    "tmdb": 39109
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 26,
+  "genres": [
+    "Comedy",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA"
+  ]
+}

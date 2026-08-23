@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_dostoevsky_2011",
+  "title": "Dostoevsky",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q4167255",
+    "imdb": "tt3375008",
+    "tmdb": 66982
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Biography",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "RU"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_bear_whisperer_2010",
+  "title": "Bear Whisperer",
+  "start_year": 2010,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q16950825"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 26,
+  "genres": [
+    "reality television"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

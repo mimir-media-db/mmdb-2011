@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_budoy_2011",
+  "title": "Budoy",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q1654253",
+    "imdb": "tt2081650",
+    "tmdb": 206105
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 110,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

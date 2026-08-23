@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_kitchen_superstar_2011",
+  "title": "Kitchen Superstar",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q6417990",
+    "imdb": "tt1881674",
+    "tmdb": 39092
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 63,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

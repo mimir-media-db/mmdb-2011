@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_hamish_and_andys_gap_year_2011",
+  "title": "Hamish and Andy's Gap Year",
+  "start_year": 2011,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q5645407"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 29,
+  "genres": [
+    "comedy television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

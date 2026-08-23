@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_schlawiner_2011",
+  "title": "Schlawiner",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q2238580",
+    "imdb": "tt1861808",
+    "tmdb": 41417
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 27,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AT"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "s_killing_2011",
+  "title": "The Killing",
+  "start_year": 2011,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q28214",
+    "imdb": "tt1637727",
+    "tmdb": 34415
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 44,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA",
+    "US"
+  ]
+}

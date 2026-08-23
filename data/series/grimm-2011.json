@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_grimm_2011",
+  "title": "Grimm",
+  "start_year": 2011,
+  "end_year": 2017,
+  "external_ids": {
+    "wikidata": "Q2748",
+    "imdb": "tt1830617",
+    "tmdb": 39351
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 6,
+  "total_episodes": 123,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

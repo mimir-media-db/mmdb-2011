@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_los_archivos_del_cardenal_2011",
+  "title": "Los archivos del cardenal",
+  "start_year": 2011,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q5688475",
+    "imdb": "tt1998766",
+    "tmdb": 80769
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 24,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CL"
+  ]
+}

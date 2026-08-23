@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_my_lover_my_wife_2011",
+  "title": "My Lover, My Wife",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q6945977",
+    "imdb": "tt1952817",
+    "tmdb": 37717
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 63,
+  "genres": [
+    "Drama",
+    "Mystery",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

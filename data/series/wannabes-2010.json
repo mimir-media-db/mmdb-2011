@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_wannabes_2010",
+  "title": "The Wannabes",
+  "start_year": 2010,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q1217378",
+    "imdb": "tt1454884",
+    "tmdb": 30702
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 26,
+  "genres": [
+    "Comedy",
+    "Family",
+    "Music"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

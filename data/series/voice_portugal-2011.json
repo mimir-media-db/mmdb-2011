@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_voice_portugal_2011",
+  "title": "The Voice Portugal",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q4660517",
+    "imdb": "tt3632686",
+    "tmdb": 224970
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 32,
+  "genres": [
+    "Game-Show",
+    "Music"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PT"
+  ]
+}

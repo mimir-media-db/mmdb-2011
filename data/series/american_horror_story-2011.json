@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_american_horror_story_2011",
+  "title": "American Horror Story",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q53922",
+    "imdb": "tt1844624",
+    "tmdb": 1413
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 12,
+  "total_episodes": 132,
+  "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

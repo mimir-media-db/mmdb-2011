@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_amaya_2011",
+  "title": "Amaya",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q4740745",
+    "imdb": "tt1849249",
+    "tmdb": 35275
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 165,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

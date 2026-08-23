@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_vaziate_sefid_2011",
+  "title": "Vaziat-e Sefid",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q5956978",
+    "imdb": "tt6217954",
+    "tmdb": 299590
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Drama",
+    "Romance",
+    "War"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IR"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_nils_holgerssons_wunderbare_reise_2011",
+  "title": "Nils Holgerssons wunderbare Reise",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q1992357",
+    "imdb": "tt2125222",
+    "tmdb": 60630
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Adventure",
+    "Family",
+    "Fantasy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE",
+    "SE"
+  ]
+}

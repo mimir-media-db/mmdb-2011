@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_chopper_2010",
+  "title": "Chopper",
+  "start_year": 2010,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q123528058",
+    "imdb": "tt1992107"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Horror"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

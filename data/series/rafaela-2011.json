@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_rafaela_2011",
+  "title": "Rafaela",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q265961",
+    "imdb": "tt1821128",
+    "tmdb": 38948
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 120,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "MX"
+  ]
+}

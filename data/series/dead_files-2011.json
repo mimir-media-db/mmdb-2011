@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_dead_files_2011",
+  "title": "The Dead Files",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q7729291",
+    "imdb": "tt2012511",
+    "tmdb": 40971
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 6,
+  "total_episodes": 57,
+  "genres": [
+    "Fantasy",
+    "Horror",
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

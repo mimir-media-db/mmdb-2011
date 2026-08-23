@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_scott_bailey_2011",
+  "title": "Scott & Bailey",
+  "start_year": 2011,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q6332944",
+    "imdb": "tt1843678",
+    "tmdb": 39551
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 33,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

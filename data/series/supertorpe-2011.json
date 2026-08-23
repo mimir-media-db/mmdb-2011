@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_supertorpe_2011",
+  "title": "Supertorpe",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q1975854",
+    "imdb": "tt2223275",
+    "tmdb": 44067
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 52,
+  "genres": [
+    "Comedy",
+    "Family",
+    "Fantasy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AR"
+  ]
+}

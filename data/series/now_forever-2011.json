@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_now_forever_2011",
+  "title": "Now & Forever",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q12182476",
+    "imdb": "tt2331845",
+    "tmdb": 294064
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "MA"
+  ]
+}

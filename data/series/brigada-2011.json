@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_brigada_2011",
+  "title": "Brigada",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q4967134",
+    "imdb": "tt2032644",
+    "tmdb": 37607
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 122,
+  "genres": [
+    "News"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

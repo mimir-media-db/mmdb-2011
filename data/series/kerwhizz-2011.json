@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_kerwhizz_2011",
+  "title": "Kerwhizz",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q2566199",
+    "imdb": "tt1372542",
+    "tmdb": 18035
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 41,
+  "genres": [
+    "Animation",
+    "Comedy",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

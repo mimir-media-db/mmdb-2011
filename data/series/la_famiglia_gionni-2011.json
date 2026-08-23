@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_la_famiglia_gionni_2011",
+  "title": "La famiglia Gionni",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q3822239",
+    "imdb": "tt2179642"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 27,
+  "genres": [
+    "Comedy",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IT"
+  ]
+}

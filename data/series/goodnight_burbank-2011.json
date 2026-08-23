@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_goodnight_burbank_2011",
+  "title": "Goodnight Burbank",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q5583511"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 6,
+  "genres": [
+    "comedy television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

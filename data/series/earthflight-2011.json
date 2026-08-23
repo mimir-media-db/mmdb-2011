@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_earthflight_2011",
+  "title": "Earthflight",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q1704911",
+    "imdb": "tt2346091",
+    "tmdb": 43388
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 6,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

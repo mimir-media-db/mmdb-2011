@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_green_rose_2011",
+  "title": "Green Rose",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q5603163",
+    "imdb": "tt1773984",
+    "tmdb": 31880
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 73,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

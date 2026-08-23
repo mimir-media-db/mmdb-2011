@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_carnation_2011",
+  "title": "Carnation",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q1094960",
+    "imdb": "tt1817355",
+    "tmdb": 41507
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 151,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

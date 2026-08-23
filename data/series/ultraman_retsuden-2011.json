@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_ultraman_retsuden_2011",
+  "title": "Ultraman Retsuden",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q5228475",
+    "tmdb": 40046
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 104,
+  "countries": [
+    "JP"
+  ]
+}

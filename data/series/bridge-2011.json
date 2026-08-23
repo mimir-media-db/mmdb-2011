@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "s_bridge_2011",
+  "title": "The Bridge",
+  "start_year": 2011,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q1211796",
+    "imdb": "tt1733785",
+    "tmdb": 45016
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 38,
+  "genres": [
+    "Crime",
+    "Mystery",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE",
+    "DK",
+    "SE"
+  ]
+}

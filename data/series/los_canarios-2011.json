@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_los_canarios_2011",
+  "title": "Los Canarios",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q2839227",
+    "imdb": "tt2772284"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 110,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CO"
+  ]
+}

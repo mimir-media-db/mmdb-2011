@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_scouted_2011",
+  "title": "Scouted",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q7438341",
+    "imdb": "tt2095385"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_welcome_to_the_show_2011",
+  "title": "Welcome to the Show",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q16256829"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 1,
+  "genres": [
+    "sitcom",
+    "comedy television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

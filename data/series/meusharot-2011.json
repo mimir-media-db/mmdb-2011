@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_meusharot_2011",
+  "title": "Me'usharot",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q7759595",
+    "imdb": "tt2955588",
+    "tmdb": 39067
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 24,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IL"
+  ]
+}

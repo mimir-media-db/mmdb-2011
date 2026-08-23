@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_game_of_life_2011",
+  "title": "The Game of Life",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q7735726"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "countries": [
+    "US"
+  ]
+}

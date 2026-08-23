@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_real_school_2011",
+  "title": "Real School",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q12594064"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 40,
+  "genres": [
+    "sitcom"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

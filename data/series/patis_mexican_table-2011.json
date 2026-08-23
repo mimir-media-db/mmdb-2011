@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_patis_mexican_table_2011",
+  "title": "Pati's Mexican Table",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q106430420",
+    "imdb": "tt1842155",
+    "tmdb": 57602
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Reality-TV",
+    "Talk-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

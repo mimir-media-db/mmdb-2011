@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_el_elegido_2011",
+  "title": "El elegido",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q1974663",
+    "imdb": "tt1847067",
+    "tmdb": 109933
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 154,
+  "genres": [
+    "Drama",
+    "Romance",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AR"
+  ]
+}

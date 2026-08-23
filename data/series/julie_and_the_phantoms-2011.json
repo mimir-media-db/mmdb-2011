@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_julie_and_the_phantoms_2011",
+  "title": "Julie and the Phantoms",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q2082472",
+    "imdb": "tt2090152",
+    "tmdb": 104617
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 26,
+  "genres": [
+    "Family",
+    "Fantasy",
+    "Musical"
+  ],
+  "is_adult": false,
+  "countries": [
+    "BR"
+  ]
+}

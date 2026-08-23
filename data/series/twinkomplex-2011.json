@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_twinkomplex_2011",
+  "title": "TwinKomplex",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q7858065",
+    "imdb": "tt2152885"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 12,
+  "genres": [
+    "Crime",
+    "History",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

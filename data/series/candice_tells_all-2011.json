@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_candice_tells_all_2011",
+  "title": "Candice Tells All",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q5031706",
+    "imdb": "tt2336655",
+    "tmdb": 35066
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA"
+  ]
+}

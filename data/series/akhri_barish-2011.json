@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_akhri_barish_2011",
+  "title": "Akhri Barish",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q4700787",
+    "imdb": "tt30325220"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 32,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PK"
+  ]
+}

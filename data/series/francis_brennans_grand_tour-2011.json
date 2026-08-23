@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_francis_brennans_grand_tour_2011",
+  "title": "Francis Brennan's Grand Tour",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q21160983"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 6,
+  "countries": [
+    "IE"
+  ]
+}

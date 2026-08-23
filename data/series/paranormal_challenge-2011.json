@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_paranormal_challenge_2011",
+  "title": "Paranormal Challenge",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q7135543",
+    "imdb": "tt1967680",
+    "tmdb": 39514
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 12,
+  "genres": [
+    "Documentary",
+    "Mystery",
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

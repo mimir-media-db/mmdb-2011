@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_worlds_most_dangerous_roads_2011",
+  "title": "World's Most Dangerous Roads",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q8035250",
+    "imdb": "tt2078521",
+    "tmdb": 63272
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 9,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

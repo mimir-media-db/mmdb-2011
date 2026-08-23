@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_suburgatory_2011",
+  "title": "Suburgatory",
+  "start_year": 2011,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q53641",
+    "imdb": "tt1741256",
+    "tmdb": 39357
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 57,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

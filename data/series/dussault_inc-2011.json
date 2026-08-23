@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_dussault_inc_2011",
+  "title": "Dussault Inc.",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q5316950",
+    "imdb": "tt1719785",
+    "tmdb": 41936
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 32,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA"
+  ]
+}

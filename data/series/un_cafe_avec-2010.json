@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_un_cafe_avec_2010",
+  "title": "Un café avec",
+  "start_year": 2010,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q3548412"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 4,
+  "genres": [
+    "Drama",
+    "Spy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "SN"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_working_class_2011",
+  "title": "Working Class",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q8034896",
+    "imdb": "tt1707394",
+    "tmdb": 35369
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 12,
+  "genres": [
+    "Comedy",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_real_confessions_2011",
+  "title": "Real Confessions",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q7300874",
+    "tmdb": 42286
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 14,
+  "countries": [
+    "PH"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_holos_krayiny_2011",
+  "title": "Holos Krayiny",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q4142160",
+    "imdb": "tt7787336",
+    "tmdb": 40122
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 7,
+  "total_episodes": 61,
+  "genres": [
+    "Game-Show",
+    "Music",
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "UA"
+  ]
+}
