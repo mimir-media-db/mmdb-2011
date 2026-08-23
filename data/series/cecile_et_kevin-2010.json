@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_cecile_et_kevin_2010",
+  "title": "Cécile et Kevin",
+  "start_year": 2010,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q3009815",
+    "imdb": "tt2092547"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Animation"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FR"
+  ]
+}

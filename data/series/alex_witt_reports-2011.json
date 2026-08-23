@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_alex_witt_reports_2011",
+  "title": "Alex Witt Reports",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q7979481"
+  },
+  "last_updated": "2026-08-23",
+  "countries": [
+    "US"
+  ]
+}

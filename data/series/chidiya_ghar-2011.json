@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_chidiya_ghar_2011",
+  "title": "Chidiya Ghar",
+  "start_year": 2011,
+  "end_year": 2017,
+  "external_ids": {
+    "wikidata": "Q5096615"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 1522,
+  "countries": [
+    "IN"
+  ]
+}

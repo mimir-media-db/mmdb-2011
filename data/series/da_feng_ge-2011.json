@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_da_feng_ge_2011",
+  "title": "Da Feng Ge",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q5207231",
+    "tmdb": 44085
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 44,
+  "countries": [
+    "CN"
+  ]
+}

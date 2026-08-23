@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_outback_kids_2011",
+  "title": "Outback Kids",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q17019893",
+    "imdb": "tt1821114",
+    "tmdb": 44604
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 3,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

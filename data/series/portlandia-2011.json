@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_portlandia_2011",
+  "title": "Portlandia",
+  "start_year": 2011,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q1645442",
+    "imdb": "tt1780441",
+    "tmdb": 33922
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 8,
+  "total_episodes": 77,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

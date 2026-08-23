@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_hillbilly_handfishin_2011",
+  "title": "Hillbilly Handfishin'",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q3900638",
+    "tmdb": 40121
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 12,
+  "genres": [
+    "reality television"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

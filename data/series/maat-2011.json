@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_maat_2011",
+  "title": "Maat",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q6721268",
+    "imdb": "tt29603953"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 25,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PK"
+  ]
+}

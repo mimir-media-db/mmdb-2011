@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_ran_samanalayo_2011",
+  "title": "Ran Samanalayo",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q7290601"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 250,
+  "genres": [
+    "Spy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "LK"
+  ]
+}

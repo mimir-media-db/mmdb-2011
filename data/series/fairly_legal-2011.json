@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_fairly_legal_2011",
+  "title": "Fairly Legal",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q169466",
+    "imdb": "tt1586676",
+    "tmdb": 32549
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 23,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

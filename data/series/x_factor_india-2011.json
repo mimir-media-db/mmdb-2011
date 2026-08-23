@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_x_factor_india_2011",
+  "title": "X Factor India",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q8042723",
+    "imdb": "tt6081966",
+    "tmdb": 37612
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "genres": [
+    "Music",
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IN"
+  ]
+}

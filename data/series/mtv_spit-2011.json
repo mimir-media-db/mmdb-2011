@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_mtv_spit_2011",
+  "title": "MTV Spit",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q3841657"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 17,
+  "countries": [
+    "IT"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_harrys_law_2011",
+  "title": "Harry's Law",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q1156876",
+    "imdb": "tt1582453",
+    "tmdb": 32697
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 34,
+  "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

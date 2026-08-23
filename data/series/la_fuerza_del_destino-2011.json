@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_la_fuerza_del_destino_2011",
+  "title": "La Fuerza del Destino",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q478170",
+    "imdb": "tt1803425",
+    "tmdb": 34566
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 101,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "MX"
+  ]
+}

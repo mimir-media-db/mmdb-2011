@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_perez_hilton_superfan_2011",
+  "title": "Perez Hilton Superfan",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q7167915"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 4,
+  "countries": [
+    "GB"
+  ]
+}

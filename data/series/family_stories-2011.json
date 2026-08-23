@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_family_stories_2011",
+  "title": "Family Stories",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q9335065",
+    "imdb": "tt2320994"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 424,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

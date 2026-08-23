@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_news_tv_quick_response_team_2011",
+  "title": "News TV Quick Response Team",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q17081986",
+    "imdb": "tt4289946",
+    "tmdb": 44487
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "News"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

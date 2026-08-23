@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_reed_between_the_lines_2011",
+  "title": "Reed Between the Lines",
+  "start_year": 2011,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q7306629",
+    "imdb": "tt1699763",
+    "tmdb": 41353
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 27,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_jack_2011",
+  "title": "Jack",
+  "start_year": 2011,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q19572259"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 39,
+  "countries": [
+    "CA"
+  ]
+}

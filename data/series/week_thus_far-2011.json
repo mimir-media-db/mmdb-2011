@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "s_week_thus_far_2011",
+  "title": "The Week Thus Far",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q7774114"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "comedy television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA"
+  ]
+}

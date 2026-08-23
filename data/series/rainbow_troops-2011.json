@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_rainbow_troops_2011",
+  "title": "The Rainbow Troops",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q12494027"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 48,
+  "genres": [
+    "soap opera"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ID"
+  ]
+}

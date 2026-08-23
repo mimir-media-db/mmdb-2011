@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "s_poco_potteito_2011",
+  "title": "Poco Potteito",
+  "start_year": 2011,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q11339115"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "music program"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

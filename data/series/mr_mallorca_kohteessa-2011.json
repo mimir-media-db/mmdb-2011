@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_mr_mallorca_kohteessa_2011",
+  "title": "Mr. Mallorca kohteessa",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q11883302",
+    "imdb": "tt2135766"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FI"
+  ]
+}

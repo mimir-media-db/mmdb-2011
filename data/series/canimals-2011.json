@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_canimals_2011",
+  "title": "Canimals",
+  "start_year": 2011,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q3655358",
+    "imdb": "tt2174349"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 104,
+  "genres": [
+    "Animation",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

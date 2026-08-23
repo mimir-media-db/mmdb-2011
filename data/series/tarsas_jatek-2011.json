@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_tarsas_jatek_2011",
+  "title": "Társas játék",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q15114707",
+    "imdb": "tt1968961",
+    "tmdb": 75485
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 26,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "HU"
+  ]
+}

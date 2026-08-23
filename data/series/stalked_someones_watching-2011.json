@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_stalked_someones_watching_2011",
+  "title": "Stalked: Someone's Watching",
+  "start_year": 2011,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q7597273",
+    "imdb": "tt1866674",
+    "tmdb": 38674
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 38,
+  "genres": [
+    "Crime",
+    "Documentary",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

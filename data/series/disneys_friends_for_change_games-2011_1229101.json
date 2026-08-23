@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_disneys_friends_for_change_games_2011_1229101",
+  "title": "Disney's Friends for Change Games",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q1229101",
+    "imdb": "tt1980952"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 4,
+  "genres": [
+    "Reality-TV",
+    "Sport"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

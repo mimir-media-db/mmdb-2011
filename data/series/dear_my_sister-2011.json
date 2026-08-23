@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_dear_my_sister_2011",
+  "title": "Dear My Sister",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q7216436"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 130,
+  "genres": [
+    "drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_fades_2011",
+  "title": "The Fades",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q1896766",
+    "imdb": "tt1772379",
+    "tmdb": 41211
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 6,
+  "genres": [
+    "Fantasy",
+    "Horror",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

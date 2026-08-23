@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_king_2011",
+  "title": "King",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q1146542",
+    "imdb": "tt1804880",
+    "tmdb": 38910
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 21,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA"
+  ]
+}

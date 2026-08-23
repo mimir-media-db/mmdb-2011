@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_mindenbol_egy_van_2011",
+  "title": "Mindenből egy van",
+  "start_year": 2011,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q1177421",
+    "imdb": "tt2079978",
+    "tmdb": 55544
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 56,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "HU"
+  ]
+}

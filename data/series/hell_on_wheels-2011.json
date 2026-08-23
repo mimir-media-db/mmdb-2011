@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_hell_on_wheels_2011",
+  "title": "Hell on Wheels",
+  "start_year": 2011,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q1602633",
+    "imdb": "tt1699748",
+    "tmdb": 1401
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 57,
+  "genres": [
+    "Drama",
+    "Western"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

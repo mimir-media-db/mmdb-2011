@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_wnl_op_zondag_2011",
+  "title": "WNL op Zondag",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q2252693",
+    "imdb": "tt2143123",
+    "tmdb": 55981
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 22,
+  "genres": [
+    "Talk-Show"
+  ],
+  "is_adult": false,
+  "countries": []
+}

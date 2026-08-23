@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_excused_2011",
+  "title": "Excused",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q5419744",
+    "imdb": "tt1926538",
+    "tmdb": 39923
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 230,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

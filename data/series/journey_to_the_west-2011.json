@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_journey_to_the_west_2011",
+  "title": "Journey to the West",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q6296522",
+    "imdb": "tt2240929",
+    "tmdb": 32978
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 66,
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

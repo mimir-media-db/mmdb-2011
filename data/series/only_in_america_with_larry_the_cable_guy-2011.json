@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_only_in_america_with_larry_the_cable_guy_2011",
+  "title": "Only in America with Larry the Cable Guy",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q7094317",
+    "imdb": "tt1832727",
+    "tmdb": 38918
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 50,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

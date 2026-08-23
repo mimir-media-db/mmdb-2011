@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_weemseesdet_2010",
+  "title": "Weemseesdet",
+  "start_year": 2010,
+  "end_year": 2010,
+  "external_ids": {
+    "wikidata": "Q1425933",
+    "imdb": "tt2321027",
+    "tmdb": 97298
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 24,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "LU"
+  ]
+}

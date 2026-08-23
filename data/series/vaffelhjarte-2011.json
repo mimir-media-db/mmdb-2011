@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_vaffelhjarte_2011",
+  "title": "Vaffelhjarte",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q4162674",
+    "imdb": "tt5251552"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 7,
+  "genres": [
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "NO"
+  ]
+}

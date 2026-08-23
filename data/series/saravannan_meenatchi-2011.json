@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_saravannan_meenatchi_2011",
+  "title": "Saravannan Meenatchi",
+  "start_year": 2011,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q7423411",
+    "imdb": "tt11299474"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 1186,
+  "genres": [
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IN"
+  ]
+}

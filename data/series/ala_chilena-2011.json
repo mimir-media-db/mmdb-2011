@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_ala_chilena_2011",
+  "title": "Ala chilena",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q5662012"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 7,
+  "countries": [
+    "CL"
+  ]
+}

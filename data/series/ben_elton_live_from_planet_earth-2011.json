@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_ben_elton_live_from_planet_earth_2011",
+  "title": "Ben Elton Live from Planet Earth",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q4885601"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 3,
+  "genres": [
+    "comedy television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

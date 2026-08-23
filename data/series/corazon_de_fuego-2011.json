@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_corazon_de_fuego_2011",
+  "title": "Corazón de fuego",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q5169688",
+    "imdb": "tt2147829"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 163,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CL",
+    "PE"
+  ]
+}

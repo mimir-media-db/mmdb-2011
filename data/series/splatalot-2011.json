@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "s_splatalot_2011",
+  "title": "Splatalot!",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q7578420",
+    "imdb": "tt1859289",
+    "tmdb": 39036
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 53,
+  "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA",
+    "US"
+  ]
+}

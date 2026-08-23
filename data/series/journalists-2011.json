@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_journalists_2011",
+  "title": "The Journalists",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q6714663",
+    "imdb": "tt26693762"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 6,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IL"
+  ]
+}

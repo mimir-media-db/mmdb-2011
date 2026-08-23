@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_for_lkker_til_love_2011",
+  "title": "For lækker til love",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q61059468"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 61,
+  "genres": [
+    "reality show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DK"
+  ]
+}

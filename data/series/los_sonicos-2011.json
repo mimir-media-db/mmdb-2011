@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_los_sonicos_2011",
+  "title": "Los Sónicos",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q5980419",
+    "imdb": "tt2056148",
+    "tmdb": 101024
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 13,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AR"
+  ]
+}

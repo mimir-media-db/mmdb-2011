@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_la_viuda_joven_2011",
+  "title": "La viuda joven",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q261235",
+    "imdb": "tt1885930",
+    "tmdb": 38899
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 141,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Horror"
+  ],
+  "is_adult": false,
+  "countries": [
+    "VE"
+  ]
+}

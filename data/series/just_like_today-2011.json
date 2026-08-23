@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_just_like_today_2011",
+  "title": "Just Like Today",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q6814738",
+    "tmdb": 198240
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 128,
+  "genres": [
+    "drama television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

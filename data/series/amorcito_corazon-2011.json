@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_amorcito_corazon_2011",
+  "title": "Amorcito Corazón",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q1247433",
+    "imdb": "tt2046305",
+    "tmdb": 40408
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 206,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "MX"
+  ]
+}

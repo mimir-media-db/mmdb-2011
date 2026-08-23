@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_swing_2010",
+  "title": "Swing",
+  "start_year": 2010,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q110467014",
+    "imdb": "tt11866140",
+    "tmdb": 38541
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 44,
+  "genres": [
+    "Documentary",
+    "Reality-TV",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

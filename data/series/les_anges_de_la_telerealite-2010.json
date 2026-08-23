@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_les_anges_de_la_telerealite_2010",
+  "title": "Les Anges de la télé-réalité",
+  "start_year": 2010,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q219061"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 8,
+  "genres": [
+    "reality television"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FR"
+  ]
+}

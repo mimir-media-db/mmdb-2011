@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_happy_yipee_yehey_2011",
+  "title": "Happy Yipee Yehey!",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q5877400",
+    "tmdb": 35387
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 302,
+  "countries": [
+    "PH"
+  ]
+}

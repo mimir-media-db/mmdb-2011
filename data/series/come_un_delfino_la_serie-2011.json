@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_come_un_delfino_la_serie_2011",
+  "title": "Come un delfino - La serie",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q3684210",
+    "imdb": "tt2336707"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 6,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IT"
+  ]
+}

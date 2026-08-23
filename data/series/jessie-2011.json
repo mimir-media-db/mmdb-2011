@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_jessie_2011",
+  "title": "Jessie",
+  "start_year": 2011,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q659653",
+    "imdb": "tt1865769",
+    "tmdb": 38974
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 98,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

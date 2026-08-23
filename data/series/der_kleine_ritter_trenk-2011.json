@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_der_kleine_ritter_trenk_2011",
+  "title": "Der kleine Ritter Trenk",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q1199266",
+    "imdb": "tt2102640",
+    "tmdb": 40989
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 26,
+  "genres": [
+    "Animation"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_five_2011",
+  "title": "The Five",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q7734264",
+    "imdb": "tt1981471",
+    "tmdb": 39860
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "genres": [
+    "Talk-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

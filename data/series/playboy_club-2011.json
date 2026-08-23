@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_playboy_club_2011",
+  "title": "The Playboy Club",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q888831",
+    "imdb": "tt1797475",
+    "tmdb": 39278
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 5,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

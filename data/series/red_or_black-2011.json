@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_red_or_black_2011",
+  "title": "Red or Black?",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q5245701",
+    "imdb": "tt2309561"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 14,
+  "genres": [
+    "Game-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

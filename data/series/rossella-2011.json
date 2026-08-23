@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_rossella_2011",
+  "title": "Rossella",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q2817310",
+    "imdb": "tt1812418",
+    "tmdb": 40882
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 12,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IT"
+  ]
+}

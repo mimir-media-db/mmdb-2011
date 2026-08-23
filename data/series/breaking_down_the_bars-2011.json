@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_breaking_down_the_bars_2011",
+  "title": "Breaking Down the Bars",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q4959546"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 7,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

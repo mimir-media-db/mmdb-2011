@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_amar_y_temer_2011",
+  "title": "Amar y temer",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q4740063",
+    "imdb": "tt1895656"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 90,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CO"
+  ]
+}

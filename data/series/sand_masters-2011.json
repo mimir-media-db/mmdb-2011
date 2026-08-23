@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_sand_masters_2011",
+  "title": "Sand Masters",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q7415834",
+    "imdb": "tt1949918",
+    "tmdb": 39587
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 25,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

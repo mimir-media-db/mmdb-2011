@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_sky_court_2011",
+  "title": "Sky Court",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q626417",
+    "imdb": "tt13802014",
+    "tmdb": 66424
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 8,
+  "genres": [
+    "Drama",
+    "Fantasy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "RU"
+  ]
+}

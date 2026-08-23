@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_pm_2011",
+  "title": "PM",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q6055434",
+    "imdb": "tt1271991"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Family",
+    "News",
+    "Talk-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AR"
+  ]
+}

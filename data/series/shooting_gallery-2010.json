@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_shooting_gallery_2010",
+  "title": "Shooting Gallery",
+  "start_year": 2010,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q7500550",
+    "imdb": "tt0927491"
+  },
+  "last_updated": "2026-08-23",
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_story_of_ireland_2011",
+  "title": "The Story of Ireland",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q7766764",
+    "imdb": "tt4027192",
+    "tmdb": 111313
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 5,
+  "genres": [
+    "Documentary",
+    "History"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IE"
+  ]
+}

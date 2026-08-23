@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_friday_download_2011",
+  "title": "Friday Download",
+  "start_year": 2011,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q5503487",
+    "imdb": "tt1949706",
+    "tmdb": 39212
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 9,
+  "total_episodes": 183,
+  "genres": [
+    "Family",
+    "News"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_paranormal_witness_2011",
+  "title": "Paranormal Witness",
+  "start_year": 2011,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q7135550",
+    "imdb": "tt1874066",
+    "tmdb": 40919
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 51,
+  "genres": [
+    "Documentary",
+    "Horror",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

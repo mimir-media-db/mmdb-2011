@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_roverville_2011",
+  "title": "Roverville",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q16736422"
+  },
+  "last_updated": "2026-08-23",
+  "countries": [
+    "GB"
+  ]
+}

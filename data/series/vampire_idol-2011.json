@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_vampire_idol_2011",
+  "title": "Vampire Idol",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q15402043",
+    "imdb": "tt2457406",
+    "tmdb": 83200
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 79,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

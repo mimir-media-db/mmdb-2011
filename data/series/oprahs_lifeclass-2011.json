@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_oprahs_lifeclass_2011",
+  "title": "Oprah's Lifeclass",
+  "start_year": 2011,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q7098671",
+    "imdb": "tt2007210",
+    "tmdb": 42020
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 63,
+  "genres": [
+    "Talk-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

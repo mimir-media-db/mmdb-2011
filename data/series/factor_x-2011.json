@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_factor_x_2011",
+  "title": "Factor X",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q3738254"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 20,
+  "genres": [
+    "reality television"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CL"
+  ]
+}

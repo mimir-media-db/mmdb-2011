@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_ojakgyo_family_2011",
+  "title": "Ojakgyo Family",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q492510",
+    "imdb": "tt3211152",
+    "tmdb": 42384
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 58,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

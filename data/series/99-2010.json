@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_99_2010",
+  "title": "The 99",
+  "start_year": 2010,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q21999839",
+    "imdb": "tt2242637"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 52,
+  "genres": [
+    "Animation",
+    "Sci-Fi"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

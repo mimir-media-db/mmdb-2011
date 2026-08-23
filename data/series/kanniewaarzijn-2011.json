@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "s_kanniewaarzijn_2011",
+  "title": "Kanniewaarzijn",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q4339933"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 16,
+  "genres": [
+    "satire"
+  ],
+  "is_adult": false,
+  "countries": []
+}

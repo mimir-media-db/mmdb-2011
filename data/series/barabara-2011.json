@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_barabara_2011",
+  "title": "Barabara",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q12596398"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 4,
+  "genres": [
+    "drama television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

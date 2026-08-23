@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_die_groe_chance_2010",
+  "title": "Die große Chance",
+  "start_year": 2010,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q74854287",
+    "imdb": "tt2054969",
+    "tmdb": 127322
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 38,
+  "genres": [
+    "Game-Show",
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AT"
+  ]
+}

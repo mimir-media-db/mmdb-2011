@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_hotel_de_locura_2010",
+  "title": "Hotel de Locura",
+  "start_year": 2010,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q6445039"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "telenovela"
+  ],
+  "is_adult": false,
+  "countries": []
+}

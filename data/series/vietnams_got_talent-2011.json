@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_vietnams_got_talent_2011",
+  "title": "Vietnam's Got Talent",
+  "start_year": 2011,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q7928460",
+    "tmdb": 41919
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 26,
+  "genres": [
+    "reality television"
+  ],
+  "is_adult": false,
+  "countries": [
+    "VN"
+  ]
+}

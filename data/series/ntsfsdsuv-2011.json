@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_ntsfsdsuv_2011",
+  "title": "NTSF:SD:SUV::",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q2020071",
+    "imdb": "tt1783495",
+    "tmdb": 39106
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 39,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

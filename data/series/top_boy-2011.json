@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_top_boy_2011",
+  "title": "Top Boy",
+  "start_year": 2011,
+  "end_year": 2023,
+  "external_ids": {
+    "wikidata": "Q7824431",
+    "imdb": "tt1830379",
+    "tmdb": 41889
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 32,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

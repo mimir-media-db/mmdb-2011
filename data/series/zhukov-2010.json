@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_zhukov_2010",
+  "title": "Zhukov",
+  "start_year": 2010,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q4181417",
+    "imdb": "tt4042122",
+    "tmdb": 204066
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 12,
+  "genres": [
+    "Biography",
+    "History",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "RU"
+  ]
+}

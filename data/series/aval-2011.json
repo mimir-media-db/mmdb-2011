@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_aval_2011",
+  "title": "Aval",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q20311562",
+    "imdb": "tt12403638"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 339,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IN"
+  ]
+}

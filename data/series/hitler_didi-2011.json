@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_hitler_didi_2011",
+  "title": "Hitler Didi",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q3627893",
+    "imdb": "tt6956676",
+    "tmdb": 41933
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 448,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IN"
+  ]
+}

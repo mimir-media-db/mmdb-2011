@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_baker_boys_2011",
+  "title": "Baker Boys",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q4849120",
+    "imdb": "tt1708951",
+    "tmdb": 42024
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

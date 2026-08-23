@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_prime_suspect_2011",
+  "title": "Prime Suspect",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q2469905",
+    "imdb": "tt1582456",
+    "tmdb": 39684
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 13,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

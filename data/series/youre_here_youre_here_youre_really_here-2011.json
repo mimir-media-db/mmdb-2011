@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_youre_here_youre_here_youre_really_here_2011",
+  "title": "You're Here, You're Here, You're Really Here",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q6854276",
+    "tmdb": 235328
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 60,
+  "genres": [
+    "sitcom"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

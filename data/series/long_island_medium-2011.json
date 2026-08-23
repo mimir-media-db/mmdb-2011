@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_long_island_medium_2011",
+  "title": "Long Island Medium",
+  "start_year": 2011,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q3388258",
+    "imdb": "tt2010806",
+    "tmdb": 45322
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 8,
+  "total_episodes": 117,
+  "genres": [
+    "Documentary",
+    "Mystery",
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

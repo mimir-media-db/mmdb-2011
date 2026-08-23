@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_dirty_sexy_things_2011",
+  "title": "Dirty Sexy Things",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q5281089",
+    "imdb": "tt2048171",
+    "tmdb": 39722
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_its_all_about_amy_2011",
+  "title": "It's All About Amy",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q16995188",
+    "imdb": "tt2126834"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

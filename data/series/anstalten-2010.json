@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_anstalten_2010",
+  "title": "Anstalten",
+  "start_year": 2010,
+  "end_year": 2010,
+  "external_ids": {
+    "wikidata": "Q12301935",
+    "imdb": "tt1880451",
+    "tmdb": 43637
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DK"
+  ]
+}

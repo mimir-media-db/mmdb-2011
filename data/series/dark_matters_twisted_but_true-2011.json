@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_dark_matters_twisted_but_true_2011",
+  "title": "Dark Matters: Twisted But True",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q5223317",
+    "imdb": "tt2014554",
+    "tmdb": 43832
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 19,
+  "genres": [
+    "Documentary",
+    "Horror",
+    "Sci-Fi"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

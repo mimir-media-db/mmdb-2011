@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_etazhna_sobstvenost_2011",
+  "title": "Etazhna sobstvenost",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q12279978"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 48,
+  "genres": [
+    "comedy television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "BG"
+  ]
+}

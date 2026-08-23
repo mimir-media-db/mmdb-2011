@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_les_etatsunis_vus_du_ciel_2010",
+  "title": "Les Etats-Unis vus du ciel",
+  "start_year": 2010,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q117757481"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 4,
+  "genres": [
+    "Documentary",
+    "television serial"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FR"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_around_the_world_in_80_ways_2011",
+  "title": "Around the World in 80 Ways",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q4795651",
+    "imdb": "tt1911720",
+    "tmdb": 42768
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

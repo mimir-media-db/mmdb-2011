@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_restoration_home_2011",
+  "title": "Restoration Home",
+  "start_year": 2011,
+  "end_year": 2013,
+  "external_ids": {
+    "wikidata": "Q7316208",
+    "imdb": "tt1991691",
+    "tmdb": 38877
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 20,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

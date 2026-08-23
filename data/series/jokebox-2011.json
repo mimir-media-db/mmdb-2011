@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_jokebox_2011",
+  "title": "Jokebox",
+  "start_year": 2011,
+  "end_year": 2012,
+  "external_ids": {
+    "wikidata": "Q11928246",
+    "imdb": "tt2394535"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 13,
+  "genres": [
+    "Animation"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ES"
+  ]
+}

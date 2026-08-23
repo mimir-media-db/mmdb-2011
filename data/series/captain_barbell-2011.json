@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_captain_barbell_2011",
+  "title": "Captain Barbell",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q5036551",
+    "imdb": "tt1889606",
+    "tmdb": 31933
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 88,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

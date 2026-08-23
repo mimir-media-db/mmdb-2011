@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_white_christmas_2011",
+  "title": "White Christmas",
+  "start_year": 2011,
+  "end_year": 2011,
+  "external_ids": {
+    "wikidata": "Q12625673",
+    "imdb": "tt2441808",
+    "tmdb": 45311
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Horror"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

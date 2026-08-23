@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_austin_ally_2011",
+  "title": "Austin & Ally",
+  "start_year": 2011,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q780941",
+    "imdb": "tt1830491",
+    "tmdb": 35279
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 87,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}
