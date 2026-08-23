@@ -15,5 +15,17 @@
     "Biography",
     "Documentary"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "CA",
+    "CN",
+    "DE",
+    "FR",
+    "GB",
+    "IN",
+    "JP",
+    "NP",
+    "SG",
+    "US"
+  ]
 }

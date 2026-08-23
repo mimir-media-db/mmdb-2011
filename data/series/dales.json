@@ -7,7 +7,10 @@
   "external_ids": {
     "wikidata": "Q16991615"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 3,
-  "total_episodes": 36
+  "total_episodes": 36,
+  "countries": [
+    "GB"
+  ]
 }

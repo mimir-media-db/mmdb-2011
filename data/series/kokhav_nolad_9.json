@@ -7,6 +7,9 @@
   "external_ids": {
     "wikidata": "Q17067762"
   },
-  "last_updated": "2026-08-17",
-  "total_seasons": 9
+  "last_updated": "2026-08-23",
+  "total_seasons": 9,
+  "countries": [
+    "IL"
+  ]
 }

@@ -8,6 +8,9 @@
     "wikidata": "Q7579125",
     "tmdb": 38176
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 40
+  "last_updated": "2026-08-23",
+  "total_episodes": 40,
+  "countries": [
+    "PH"
+  ]
 }

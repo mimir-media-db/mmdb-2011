@@ -8,7 +8,10 @@
     "wikidata": "Q17069219",
     "tmdb": 59993
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 6,
-  "total_episodes": 72
+  "total_episodes": 72,
+  "countries": [
+    "PH"
+  ]
 }

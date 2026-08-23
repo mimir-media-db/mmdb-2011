@@ -12,5 +12,9 @@
     "political satire",
     "political poetry"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "LV",
+    "RU"
+  ]
 }
