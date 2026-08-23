@@ -9,7 +9,13 @@
     "imdb": "tt1411704",
     "tmdb": 50359
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-03-30",
-  "runtime_minutes": 95
+  "runtime_minutes": 95,
+  "genres": [
+    "Adventure",
+    "Animation",
+    "Comedy"
+  ],
+  "is_adult": false
 }

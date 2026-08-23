@@ -9,6 +9,10 @@
     "imdb": "tt1234927",
     "tmdb": 792715
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-07-11"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-07-11",
+  "genres": [
+    "Thriller"
+  ],
+  "is_adult": false
 }

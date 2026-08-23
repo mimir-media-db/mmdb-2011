@@ -9,6 +9,12 @@
     "imdb": "tt1836210",
     "tmdb": 61123
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-04-20"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-04-20",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false
 }

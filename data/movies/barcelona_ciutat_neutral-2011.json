@@ -8,7 +8,11 @@
     "wikidata": "Q97156232",
     "imdb": "tt1755047"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-11-29",
-  "runtime_minutes": 180
+  "runtime_minutes": 180,
+  "genres": [
+    "History"
+  ],
+  "is_adult": false
 }

@@ -8,6 +8,12 @@
     "wikidata": "Q96371138",
     "imdb": "tt2193003"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-01-01"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-01-01",
+  "genres": [
+    "Documentary",
+    "Music",
+    "Short"
+  ],
+  "is_adult": false
 }

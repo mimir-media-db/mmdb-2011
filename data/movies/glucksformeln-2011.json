@@ -7,6 +7,10 @@
   "external_ids": {
     "wikidata": "Q106718738"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-04-14"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-04-14",
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false
 }

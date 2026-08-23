@@ -9,7 +9,13 @@
     "imdb": "tt1886651",
     "tmdb": 82123
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-12-25",
-  "runtime_minutes": 87
+  "runtime_minutes": 87,
+  "genres": [
+    "Biography",
+    "Drama",
+    "History"
+  ],
+  "is_adult": false
 }

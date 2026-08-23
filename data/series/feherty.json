@@ -8,5 +8,9 @@
     "wikidata": "Q5441496",
     "imdb": "tt1962630"
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Talk-Show"
+  ],
+  "is_adult": false
 }

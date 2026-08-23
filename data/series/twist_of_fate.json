@@ -9,6 +9,10 @@
     "imdb": "tt2318209",
     "tmdb": 50215
   },
-  "last_updated": "2026-08-17",
-  "total_seasons": 2
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false
 }

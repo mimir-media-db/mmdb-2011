@@ -9,7 +9,12 @@
     "imdb": "tt1934806",
     "tmdb": 39083
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 3,
-  "total_episodes": 2063
+  "total_episodes": 2063,
+  "genres": [
+    "Drama",
+    "Fantasy"
+  ],
+  "is_adult": false
 }

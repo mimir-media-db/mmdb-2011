@@ -8,5 +8,10 @@
     "wikidata": "Q123528456",
     "imdb": "tt2497092"
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Reality-TV",
+    "Sport"
+  ],
+  "is_adult": false
 }

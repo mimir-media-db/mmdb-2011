@@ -9,6 +9,11 @@
     "imdb": "tt5144762",
     "tmdb": 42590
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 54
+  "last_updated": "2026-08-23",
+  "total_episodes": 54,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false
 }

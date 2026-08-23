@@ -9,6 +9,12 @@
     "imdb": "tt1640227",
     "tmdb": 1682633
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-04-22"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-04-22",
+  "genres": [
+    "Documentary",
+    "Short",
+    "Sport"
+  ],
+  "is_adult": false
 }

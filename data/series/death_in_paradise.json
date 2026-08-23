@@ -9,7 +9,13 @@
     "imdb": "tt1888075",
     "tmdb": 41956
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 15,
-  "total_episodes": 116
+  "total_episodes": 116,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false
 }

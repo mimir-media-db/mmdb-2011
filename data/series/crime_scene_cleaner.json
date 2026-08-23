@@ -9,7 +9,12 @@
     "imdb": "tt2147995",
     "tmdb": 51488
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 4,
-  "total_episodes": 31
+  "total_episodes": 31,
+  "genres": [
+    "Comedy",
+    "Crime"
+  ],
+  "is_adult": false
 }

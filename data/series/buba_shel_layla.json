@@ -9,6 +9,12 @@
     "imdb": "tt2635882",
     "tmdb": 50997
   },
-  "last_updated": "2026-08-17",
-  "total_seasons": 4
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "genres": [
+    "Comedy",
+    "Sport",
+    "Talk-Show"
+  ],
+  "is_adult": false
 }

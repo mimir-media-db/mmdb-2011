@@ -8,6 +8,10 @@
     "wikidata": "Q139840872",
     "tmdb": 645705
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-12-15"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-12-15",
+  "genres": [
+    "Musical"
+  ],
+  "is_adult": false
 }

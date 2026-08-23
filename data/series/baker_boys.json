@@ -9,5 +9,10 @@
     "imdb": "tt1708951",
     "tmdb": 42024
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false
 }

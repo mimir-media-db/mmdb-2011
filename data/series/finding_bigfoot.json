@@ -9,7 +9,13 @@
     "imdb": "tt1948830",
     "tmdb": 39882
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 9,
-  "total_episodes": 90
+  "total_episodes": 90,
+  "genres": [
+    "Documentary",
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false
 }

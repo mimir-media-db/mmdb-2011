@@ -9,6 +9,12 @@
     "imdb": "tt1900950",
     "tmdb": 1515736
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-03-29"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-03-29",
+  "genres": [
+    "Documentary",
+    "Family",
+    "Music"
+  ],
+  "is_adult": false
 }

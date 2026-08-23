@@ -9,7 +9,11 @@
     "imdb": "tt2082513",
     "tmdb": 79546
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-10-07",
-  "runtime_minutes": 142
+  "runtime_minutes": 142,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false
 }

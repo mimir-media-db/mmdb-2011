@@ -8,6 +8,12 @@
     "wikidata": "Q15724242",
     "imdb": "tt1865547"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-03-11"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-03-11",
+  "genres": [
+    "Drama",
+    "Musical",
+    "Romance"
+  ],
+  "is_adult": false
 }

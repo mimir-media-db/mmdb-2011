@@ -8,5 +8,10 @@
     "wikidata": "Q1566205",
     "imdb": "tt2049118"
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy",
+    "Game-Show"
+  ],
+  "is_adult": false
 }

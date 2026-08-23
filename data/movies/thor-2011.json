@@ -9,7 +9,12 @@
     "imdb": "tt0800369",
     "tmdb": 10195
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-04-27",
-  "runtime_minutes": 114
+  "runtime_minutes": 114,
+  "genres": [
+    "Action",
+    "Fantasy"
+  ],
+  "is_adult": false
 }

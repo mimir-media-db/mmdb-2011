@@ -8,7 +8,13 @@
     "wikidata": "Q5637252",
     "imdb": "tt2104403"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 6,
-  "total_episodes": 56
+  "total_episodes": 56,
+  "genres": [
+    "Comedy",
+    "Family",
+    "Talk-Show"
+  ],
+  "is_adult": false
 }
