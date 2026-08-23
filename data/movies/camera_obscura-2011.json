@@ -12,5 +12,9 @@
   "last_updated": "2026-08-23",
   "release_date": "2011-10-27",
   "runtime_minutes": 94,
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "DE",
+    "ES"
+  ]
 }

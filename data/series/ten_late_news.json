@@ -7,6 +7,9 @@
   "external_ids": {
     "wikidata": "Q7699218"
   },
-  "last_updated": "2026-08-17",
-  "total_seasons": 23
+  "last_updated": "2026-08-23",
+  "total_seasons": 23,
+  "countries": [
+    "AU"
+  ]
 }

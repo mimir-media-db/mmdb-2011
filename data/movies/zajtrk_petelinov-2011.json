@@ -14,5 +14,8 @@
     "concert film",
     "pornographic parody film"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "SI"
+  ]
 }
