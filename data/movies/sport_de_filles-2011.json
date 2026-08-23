@@ -9,7 +9,12 @@
     "imdb": "tt1931544",
     "tmdb": 114535
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-10-18",
-  "runtime_minutes": 101
+  "runtime_minutes": 101,
+  "genres": [
+    "Drama",
+    "Sport"
+  ],
+  "is_adult": false
 }

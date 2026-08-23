@@ -9,6 +9,12 @@
     "imdb": "tt2075847",
     "tmdb": 46064
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 52
+  "last_updated": "2026-08-23",
+  "total_episodes": 52,
+  "genres": [
+    "Comedy",
+    "Music",
+    "Talk-Show"
+  ],
+  "is_adult": false
 }

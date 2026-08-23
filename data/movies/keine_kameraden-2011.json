@@ -9,7 +9,13 @@
     "imdb": "tt1937497",
     "tmdb": 340121
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-01-01",
-  "runtime_minutes": 69
+  "runtime_minutes": 69,
+  "genres": [
+    "Biography",
+    "Documentary",
+    "History"
+  ],
+  "is_adult": false
 }

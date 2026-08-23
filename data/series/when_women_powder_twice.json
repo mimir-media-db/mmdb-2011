@@ -8,6 +8,11 @@
     "wikidata": "Q12606957",
     "imdb": "tt5616980"
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 65
+  "last_updated": "2026-08-23",
+  "total_episodes": 65,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false
 }

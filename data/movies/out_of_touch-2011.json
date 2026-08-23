@@ -8,6 +8,12 @@
     "wikidata": "Q11801210",
     "imdb": "tt2050589"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-12-08"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-12-08",
+  "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+  ],
+  "is_adult": false
 }

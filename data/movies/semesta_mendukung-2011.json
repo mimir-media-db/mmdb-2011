@@ -9,6 +9,11 @@
     "imdb": "tt2323653",
     "tmdb": 877901
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-10-20"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-10-20",
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false
 }

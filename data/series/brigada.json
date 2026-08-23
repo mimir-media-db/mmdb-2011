@@ -9,7 +9,11 @@
     "imdb": "tt2032644",
     "tmdb": 37607
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 3,
-  "total_episodes": 122
+  "total_episodes": 122,
+  "genres": [
+    "News"
+  ],
+  "is_adult": false
 }

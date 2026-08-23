@@ -9,7 +9,12 @@
     "imdb": "tt1988544",
     "tmdb": 127239
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-07-02",
-  "runtime_minutes": 80
+  "runtime_minutes": 80,
+  "genres": [
+    "Family",
+    "Fantasy"
+  ],
+  "is_adult": false
 }

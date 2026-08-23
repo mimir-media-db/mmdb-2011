@@ -8,6 +8,10 @@
     "wikidata": "Q6952970",
     "imdb": "tt8132056"
   },
-  "last_updated": "2026-08-17",
-  "total_seasons": 6
+  "last_updated": "2026-08-23",
+  "total_seasons": 6,
+  "genres": [
+    "Sport"
+  ],
+  "is_adult": false
 }

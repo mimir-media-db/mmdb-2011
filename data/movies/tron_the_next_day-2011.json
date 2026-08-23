@@ -9,7 +9,13 @@
     "imdb": "tt1865543",
     "tmdb": 73362
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-01-01",
-  "runtime_minutes": 10
+  "runtime_minutes": 10,
+  "genres": [
+    "Sci-Fi",
+    "Short",
+    "Thriller"
+  ],
+  "is_adult": false
 }

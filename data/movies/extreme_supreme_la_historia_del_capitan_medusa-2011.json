@@ -7,7 +7,11 @@
   "external_ids": {
     "wikidata": "Q5495077"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-12-25",
-  "runtime_minutes": 199
+  "runtime_minutes": 199,
+  "genres": [
+    "Action"
+  ],
+  "is_adult": false
 }

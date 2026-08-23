@@ -9,6 +9,10 @@
     "imdb": "tt2976140",
     "tmdb": 528920
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-07-08"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-07-08",
+  "genres": [
+    "Action"
+  ],
+  "is_adult": false
 }

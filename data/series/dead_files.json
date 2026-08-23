@@ -9,7 +9,13 @@
     "imdb": "tt2012511",
     "tmdb": 40971
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 6,
-  "total_episodes": 57
+  "total_episodes": 57,
+  "genres": [
+    "Fantasy",
+    "Horror",
+    "Reality-TV"
+  ],
+  "is_adult": false
 }

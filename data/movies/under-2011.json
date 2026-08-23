@@ -9,6 +9,12 @@
     "imdb": "tt1922774",
     "tmdb": 474073
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-04-27"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-04-27",
+  "genres": [
+    "Drama",
+    "Romance",
+    "Short"
+  ],
+  "is_adult": false
 }

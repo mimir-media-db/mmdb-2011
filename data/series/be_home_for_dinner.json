@@ -8,6 +8,10 @@
     "wikidata": "Q4875514",
     "tmdb": 39011
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 158
+  "last_updated": "2026-08-23",
+  "total_episodes": 158,
+  "genres": [
+    "drama television series"
+  ],
+  "is_adult": false
 }

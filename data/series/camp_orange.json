@@ -7,6 +7,11 @@
   "external_ids": {
     "wikidata": "Q5027483"
   },
-  "last_updated": "2026-08-17",
-  "total_seasons": 2
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "genres": [
+    "reality television",
+    "children's television series"
+  ],
+  "is_adult": false
 }

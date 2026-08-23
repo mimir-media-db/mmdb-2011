@@ -9,7 +9,13 @@
     "imdb": "tt1372686",
     "tmdb": 101173
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-02-14",
-  "runtime_minutes": 123
+  "runtime_minutes": 123,
+  "genres": [
+    "Drama",
+    "Thriller",
+    "War"
+  ],
+  "is_adult": false
 }

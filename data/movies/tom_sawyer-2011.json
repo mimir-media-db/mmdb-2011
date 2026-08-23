@@ -9,7 +9,12 @@
     "imdb": "tt1722484",
     "tmdb": 104711
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-09-30",
-  "runtime_minutes": 109
+  "runtime_minutes": 109,
+  "genres": [
+    "Adventure",
+    "Family"
+  ],
+  "is_adult": false
 }

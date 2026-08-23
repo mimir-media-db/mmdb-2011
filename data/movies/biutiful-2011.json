@@ -9,7 +9,12 @@
     "imdb": "tt1164999",
     "tmdb": 45958
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-03-10",
-  "runtime_minutes": 148
+  "runtime_minutes": 148,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false
 }

@@ -8,6 +8,10 @@
     "wikidata": "Q4162674",
     "imdb": "tt5251552"
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 7
+  "last_updated": "2026-08-23",
+  "total_episodes": 7,
+  "genres": [
+    "Family"
+  ],
+  "is_adult": false
 }

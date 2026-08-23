@@ -8,7 +8,13 @@
     "wikidata": "Q80336763",
     "imdb": "tt5732752"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 18,
-  "total_episodes": 911
+  "total_episodes": 911,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false
 }

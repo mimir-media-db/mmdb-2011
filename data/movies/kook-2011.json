@@ -8,6 +8,12 @@
     "wikidata": "Q7744917",
     "imdb": "tt1843293"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-01-01"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-01-01",
+  "genres": [
+    "Adventure",
+    "Short",
+    "Thriller"
+  ],
+  "is_adult": false
 }

@@ -7,5 +7,10 @@
   "external_ids": {
     "wikidata": "Q4147484"
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "political satire",
+    "political poetry"
+  ],
+  "is_adult": false
 }

@@ -9,7 +9,11 @@
     "imdb": "tt4215716",
     "tmdb": 66477
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 6,
-  "total_episodes": 60
+  "total_episodes": 60,
+  "genres": [
+    "Talk-Show"
+  ],
+  "is_adult": false
 }

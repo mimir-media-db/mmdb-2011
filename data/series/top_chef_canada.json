@@ -9,7 +9,11 @@
     "imdb": "tt1784288",
     "tmdb": 37649
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 4,
-  "total_episodes": 49
+  "total_episodes": 49,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false
 }

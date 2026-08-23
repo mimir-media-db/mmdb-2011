@@ -8,7 +8,11 @@
     "wikidata": "Q3248807",
     "imdb": "tt8227650"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 5,
-  "total_episodes": 86
+  "total_episodes": 86,
+  "genres": [
+    "Music"
+  ],
+  "is_adult": false
 }

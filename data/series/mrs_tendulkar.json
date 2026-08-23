@@ -7,6 +7,10 @@
   "external_ids": {
     "wikidata": "Q6929893"
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 212
+  "last_updated": "2026-08-23",
+  "total_episodes": 212,
+  "genres": [
+    "comedy television series"
+  ],
+  "is_adult": false
 }

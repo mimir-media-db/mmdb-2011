@@ -9,7 +9,13 @@
     "imdb": "tt2119931",
     "tmdb": 41814
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 13,
-  "total_episodes": 228
+  "total_episodes": 228,
+  "genres": [
+    "Game-Show",
+    "Music",
+    "Reality-TV"
+  ],
+  "is_adult": false
 }

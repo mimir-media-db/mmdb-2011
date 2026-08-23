@@ -9,7 +9,11 @@
     "imdb": "tt1843675",
     "tmdb": 38179
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 6,
-  "total_episodes": 36
+  "total_episodes": 36,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false
 }

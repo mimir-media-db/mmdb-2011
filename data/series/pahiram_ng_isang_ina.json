@@ -9,6 +9,12 @@
     "imdb": "tt2026387",
     "tmdb": 40082
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 65
+  "last_updated": "2026-08-23",
+  "total_episodes": 65,
+  "genres": [
+    "Action",
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false
 }

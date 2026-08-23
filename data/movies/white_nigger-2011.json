@@ -9,7 +9,11 @@
     "imdb": "tt3406134",
     "tmdb": 686809
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-06-19",
-  "runtime_minutes": 58
+  "runtime_minutes": 58,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false
 }

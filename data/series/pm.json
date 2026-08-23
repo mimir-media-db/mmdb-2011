@@ -8,5 +8,11 @@
     "wikidata": "Q6055434",
     "imdb": "tt1271991"
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Family",
+    "News",
+    "Talk-Show"
+  ],
+  "is_adult": false
 }

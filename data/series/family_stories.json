@@ -8,6 +8,10 @@
     "wikidata": "Q9335065",
     "imdb": "tt2320994"
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 424
+  "last_updated": "2026-08-23",
+  "total_episodes": 424,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false
 }

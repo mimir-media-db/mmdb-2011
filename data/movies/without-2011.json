@@ -8,7 +8,12 @@
     "wikidata": "Q139552011",
     "imdb": "tt21435592"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-05-22",
-  "runtime_minutes": 7
+  "runtime_minutes": 7,
+  "genres": [
+    "Documentary",
+    "Short"
+  ],
+  "is_adult": false
 }

@@ -9,6 +9,11 @@
     "imdb": "tt1843961",
     "tmdb": 63513
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-05-07"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-05-07",
+  "genres": [
+    "Documentary",
+    "Music"
+  ],
+  "is_adult": false
 }

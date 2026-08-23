@@ -9,5 +9,11 @@
     "imdb": "tt5161702",
     "tmdb": 42107
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy",
+    "News",
+    "Sport"
+  ],
+  "is_adult": false
 }

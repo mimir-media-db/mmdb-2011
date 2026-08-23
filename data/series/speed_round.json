@@ -8,5 +8,11 @@
     "wikidata": "Q129677652",
     "imdb": "tt9517550"
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy",
+    "News",
+    "Sport"
+  ],
+  "is_adult": false
 }

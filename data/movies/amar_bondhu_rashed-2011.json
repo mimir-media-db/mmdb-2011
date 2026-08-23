@@ -9,6 +9,10 @@
     "imdb": "tt1918969",
     "tmdb": 93529
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-04-01"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-04-01",
+  "genres": [
+    "War"
+  ],
+  "is_adult": false
 }

@@ -8,6 +8,11 @@
     "wikidata": "Q5071345",
     "imdb": "tt2955622"
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 105
+  "last_updated": "2026-08-23",
+  "total_episodes": 105,
+  "genres": [
+    "Biography",
+    "History"
+  ],
+  "is_adult": false
 }

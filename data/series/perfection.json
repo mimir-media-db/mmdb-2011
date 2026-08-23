@@ -8,7 +8,11 @@
     "wikidata": "Q7168112",
     "imdb": "tt3207870"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 5,
-  "total_episodes": 240
+  "total_episodes": 240,
+  "genres": [
+    "Game-Show"
+  ],
+  "is_adult": false
 }

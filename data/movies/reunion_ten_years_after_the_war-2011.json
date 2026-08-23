@@ -9,7 +9,12 @@
     "imdb": "tt2401733",
     "tmdb": 638927
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2011-06-17",
-  "runtime_minutes": 72
+  "runtime_minutes": 72,
+  "genres": [
+    "Documentary",
+    "War"
+  ],
+  "is_adult": false
 }

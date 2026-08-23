@@ -9,7 +9,12 @@
     "imdb": "tt1832153",
     "tmdb": 35390
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 3,
-  "total_episodes": 22
+  "total_episodes": 22,
+  "genres": [
+    "Documentary",
+    "Reality-TV"
+  ],
+  "is_adult": false
 }

@@ -9,6 +9,11 @@
     "imdb": "tt1617083",
     "tmdb": 283353
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2011-05-20"
+  "last_updated": "2026-08-23",
+  "release_date": "2011-05-20",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false
 }
